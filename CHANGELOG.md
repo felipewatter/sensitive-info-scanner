@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.2] - 2026-12-03
+
+- Synchronize contribution documentation, development dependencies, CI and release metadata.
+- Preserve compiled CLI bytes and document the historical CLI version literal; no change to scanning or validation behavior.
+
 ## 1.1.0 — 2026-10-31
 
 - Implementadas assinaturas de AWS, GitHub, Slack, Stripe, Google API, chaves privadas e segredos genéricos.

@@ -1,5 +1,10 @@
 # Sensitive Info Scanner
 
+[![Release](https://img.shields.io/github/v/release/felipewatter/sensitive-info-scanner)](https://github.com/felipewatter/sensitive-info-scanner/releases/latest)
+
+> **Versionamento:** a versão do pacote consta em `package.json` e na release oficial. O comando `--version` da CLI ainda contém o literal histórico `1.1.0`; use o manifesto e a tag para identificar a versão instalada. Exemplos que exibem essa versão reproduzem a saída atual da CLI.
+
+
 [![CI](https://github.com/felipewatter/sensitive-info-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/felipewatter/sensitive-info-scanner/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
